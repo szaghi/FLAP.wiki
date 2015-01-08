@@ -10,6 +10,6 @@ Modern Fortran standards (2003+) have introduced support for Command Line Argume
 
 #### Main Topics
 
-| Install     | Getting Started     |
-|-------------|---------------------|
-| [[Install]] | [[Getting-Started]] |
+| Download and Compile | Getting Started     |
+|----------------------|---------------------|
+| [[Download-compile]] | [[Getting-Started]] |

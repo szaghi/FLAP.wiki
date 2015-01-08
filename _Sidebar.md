@@ -14,7 +14,7 @@
 **[[Usage]]**
 
 * [[Getting-Started]]
-* [[Dive-deeper]]
+* [[Dig-deeper]]
   + [[Custom-CLI-help-message]]
   + [[Adding-CLA-to-CLI]]
   + [[CLI-parsing]]
