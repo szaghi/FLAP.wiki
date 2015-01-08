@@ -3,9 +3,9 @@
 * [[About]]
 * [[Main features]]
 * [[Todos]]
-* [[Copyrights]]
+* [[Copyrights|LICENSE.gpl3]]
 
-**Download and Compile**
+**[[Download and Compile|Download-compile]]**
 
 * [[Requirements]]
 * [[Download]]
