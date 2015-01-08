@@ -13,6 +13,7 @@
 
 **[[Usage]]**
 
+* [[A Taste of FLAP|Taste]]
 * [[Getting-Started]]
 * [[Dig-deeper]]
   + [[Custom-CLI-help-message]]
@@ -21,6 +22,6 @@
   + [[Getting-CLAs-values-from-parsed-CLI]]
 * [[Testing-Program]]
 
-* [[Version History]]
+* [[Version-History]]
 
 * [[FAQ]]
