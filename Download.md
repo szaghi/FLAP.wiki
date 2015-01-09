@@ -1,4 +1,4 @@
-The tree structure of the MaTiSSe.py project is the following:
+The tree structure of the FLAP project is the following:
 ```bash
 ├── CONTRIBUTING.md
 ├── fobos
