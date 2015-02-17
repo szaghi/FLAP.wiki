@@ -1,7 +1,15 @@
+### Latest release [![GitHub tag](https://img.shields.io/github/tag/szaghi/FLAP.svg)]()
+
+[![License](https://img.shields.io/badge/license-GNU%20GeneraL%20Public%20License%20v3%20(GPLv3)-blue.svg)]()
+
+### Status
+[![Status](https://img.shields.io/badge/status-stable-brightgreen.svg)]()
+
+#### Issues
+[![GitHub issues](https://img.shields.io/github/issues/szaghi/FLAP.svg)]()
 [![Ready in backlog](https://badge.waffle.io/szaghi/FLAP.png?label=ready&title=Ready)](https://waffle.io/szaghi/FLAP)
 [![In Progress](https://badge.waffle.io/szaghi/FLAP.png?label=in%20progress&title=In%20Progress)](https://waffle.io/szaghi/FLAP)
 [![Open bugs](https://badge.waffle.io/szaghi/FLAP.png?label=bug&title=Open%20Bugs)](https://waffle.io/szaghi/FLAP)
-[![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/szaghi/flap/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
 
 ### What is FLAP?
 

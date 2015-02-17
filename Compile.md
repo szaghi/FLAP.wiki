@@ -1,10 +1,17 @@
 FLAP has been developed on GNU/Linux architecture. Other OS are not supported (and in general there is no best alternative to GNU/Linux :-).
 
-The code provided have been successfully compiled with the following compilers:
+#### Compiler Support
+[![Compiler](https://img.shields.io/badge/GNU%20Gfortran%20Compiler-build%20fail%20with%20v4.9.x-orange.svg)]()
 
-- Intel Fortran Compiler ifort (version 12.0+)
+[![Compiler](https://img.shields.io/badge/Intel%20Fortran%20Compiler-build%20pass%20with%20v12.x+-brightgreen.svg)]()
 
-Other compilers are not supported.
+[![Compiler](https://img.shields.io/badge/IBM%20XL%20Fortran%20Compiler-not%20tested-yellow.svg)]()
+
+[![Compiler](https://img.shields.io/badge/g95%20Fortran%20Compiler-not%20tested-yellow.svg)]()
+
+[![Compiler](https://img.shields.io/badge/NAG%20Fortran%20Compiler-not%20tested-yellow.svg)]()
+
+[![Compiler](https://img.shields.io/badge/PGI%20Fortran%20Compiler-not%20tested-yellow.svg)]()
 
 FLAP relies on 4 modules:
 + [Data_Type_Command_Line_Interface](https://github.com/szaghi/FLAP/blob/master/src/Data_Type_Command_Line_Interface.f90);
