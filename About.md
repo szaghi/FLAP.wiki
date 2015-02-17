@@ -7,7 +7,9 @@
 * Stefano Zaghi, aka _szaghi_ <https://github.com/szaghi>
 
 ##### Contributors
-* not yet... be the first! More details can be found in [[CONTRIBUTING]].
+
+* _brietzke_,  <https://github.com/brietzke>;
+* ... be the next! More details can be found in [[CONTRIBUTING]].
 
 ### Documentations
 
