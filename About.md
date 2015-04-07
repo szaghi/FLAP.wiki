@@ -9,6 +9,7 @@
 ##### Contributors
 
 * _brietzke_,  <https://github.com/brietzke>;
+* _victorsndvg_,  <https://github.com/victorsndvg>;
 * ... be the next! More details can be found in [[CONTRIBUTING]].
 
 ### Documentations
