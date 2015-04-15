@@ -4,7 +4,11 @@ FLAP is mature, but it is continuously improved. Presently the most part of impr
     + main README.md documentation;
     + wiki documentation;
 + FLAP development:
-  + Try to implement [docopt](https://github.com/docopt/docopt) features;
+  + try to implement [docopt](https://github.com/docopt/docopt) features;
+  + try to implement [click](http://click.pocoo.org/4/) features;
+  + support nested subcommands;
+  + support environment variables;
 + general improvements:
   + replicate all the useful features of _argparse_;
 + any feature request is welcome.
+
