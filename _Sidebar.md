@@ -22,7 +22,8 @@
   + [[CLI-parsing]]
   + [[Getting-CLAs-values-from-parsed-CLI]]
 * [[Testing-Program]]
+* [API documentations](http://szaghi.github.io/FLAP/index.html)
 
-* [[Version-History]]
+* [[Coverage-Analysis]]
 
 * [[FAQ]]
