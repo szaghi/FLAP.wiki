@@ -13,11 +13,9 @@ FLAP has been developed on GNU/Linux architecture. Other OS are not supported (a
 
 [![Compiler](https://img.shields.io/badge/PGI%20Fortran%20Compiler-not%20tested-yellow.svg)]()
 
-FLAP relies on 4 modules:
+FLAP relies on 2 modules:
 + [Data_Type_Command_Line_Interface](https://github.com/szaghi/FLAP/blob/master/src/Data_Type_Command_Line_Interface.f90);
 + [IR_Precision](https://github.com/szaghi/FLAP/blob/master/src/IR_Precision.f90);
-+ [Lib_Strings](https://github.com/szaghi/FLAP/blob/master/src/Lib_Strings.f90);
-+ [Lib_IO_Misc](https://github.com/szaghi/FLAP/blob/master/src/Lib_IO_Misc.f90).
 
 The most easy way to compile FLAP is to use [FoBiS.py](https://github.com/szaghi/FoBiS) within the provided fobos file.
 
@@ -124,15 +122,9 @@ However, the following is the Hierarchical dependencies list for building the li
 + src/IR_Precision.f90
 + src/Data_Type_Command_Line_Interface.f90
   + src/IR_Precision.f90
-  + src/Lib_IO_Misc.f90
-  + src/Lib_Strings.f90
-+ src/Lib_IO_Misc.f90
-  + src/IR_Precision.f90
 
 The complete ordered dependencies list is:
 1. src/IR_Precision.f90
-2. src/Lib_IO_Misc.f90
-3. src/Lib_Strings.f90
 4. src/Data_Type_Command_Line_Interface.f90
 5. src/Test_Driver.f90
 
@@ -174,27 +166,12 @@ $(DOBJ)ir_precision.o: src/IR_Precision.f90
 
 $(DOBJ)Test_Driver.o: src/Test_Driver.f90 \
         $(DOBJ)ir_precision.o \
-        $(DOBJ)data_type_command_line_interface.o \
-        $(DOBJ)lib_io_misc.o
-        @echo $(COTEXT)
-        @$(FC) $(OPTSC) $(PREPROC)  $< -o $@
-
-$(DOBJ)lib_strings.o: src/Lib_Strings.f90 \
-        $(DOBJ)ir_precision.o
+        $(DOBJ)data_type_command_line_interface.o
         @echo $(COTEXT)
         @$(FC) $(OPTSC) $(PREPROC)  $< -o $@
 
 $(DOBJ)data_type_command_line_interface.o: src/Data_Type_Command_Line_Interface.f90 \
-        $(DOBJ)ir_precision.o \
-        $(DOBJ)lib_io_misc.o \
-        $(DOBJ)lib_strings.o
-        @echo $(COTEXT)
-        @$(FC) $(OPTSC) $(PREPROC)  $< -o $@
-
-$(DOBJ)lib_io_misc.o: src/Lib_IO_Misc.f90 \
-        $(DOBJ)ir_precision.o \
-        $(DOBJ)lib_io_misc.o \
-        $(DOBJ)lib_strings.o
+        $(DOBJ)ir_precision.o
         @echo $(COTEXT)
         @$(FC) $(OPTSC) $(PREPROC)  $< -o $@
 

@@ -1,17 +1,17 @@
-### Coverage analysis of *Data_Type_Command_Line_Interface.f90*
+### Coverage analysis of *Data_Type_Command_Line_Interface.F90*
 
 |Metrics Analysis|||
 | --- | --- | --- |
-|Number of executable lines                     |509||
-|Number of executed lines                       |301|59%|
-|Number of unexecuted lines                     |208|41%|
-|Number of average hits per executed lines      |27||
-|Number of procedures                           |13||
-|Number of executed procedures                  |13|100%|
+|Number of executable lines                     |546||
+|Number of executed lines                       |328|60%|
+|Number of unexecuted lines                     |218|40%|
+|Number of average hits per executed lines      |30||
+|Number of procedures                           |14||
+|Number of executed procedures                  |14|100%|
 |Number of unexecuted procedures                |0|0%|
 |Number of average hits per executed procedures |8||
 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:kZ&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=59%25%7c41%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:lY&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=60%25%7c40%25)]()
 [![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:9A&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=100%25%7c0%25)]()
 
 #### Unexecuted procedures
@@ -20,6 +20,7 @@
 
 #### Executed procedures
 
+ + *subroutine* **tokenize**: tested **3** times
  + *subroutine* **check_cla**: tested **36** times
  + *subroutine* **check_choices_cla**: tested **2** times
  + *subroutine* **get_cla**: tested **9** times
