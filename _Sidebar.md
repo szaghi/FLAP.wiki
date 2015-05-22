@@ -21,6 +21,7 @@
   + [[Adding-CLA-to-CLI]]
   + [[CLI-parsing]]
   + [[Getting-CLAs-values-from-parsed-CLI]]
+  + [[Nested_SubCommands]]
 * [[Testing-Program]]
 * [API documentations](http://szaghi.github.io/FLAP/index.html)
 

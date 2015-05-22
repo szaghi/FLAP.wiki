@@ -1,10 +1,11 @@
 CLA cannot be directly defined and modified: to handle a CLA you must use CLI methods. Adding CLA to CLI is performed through the _add_ method:
 ```fortran
-  call cli%add(pref,switch,switch_ab,help,required,positional,position,act,def,nargs,choices,error)
+  call cli%add(pref,group,switch,switch_ab,help,required,positional,position,act,def,nargs,choices,error)
 ```
 where
 ```fortran
 character(*), optional, intent(IN)::  pref       !< Prefixing string.
+character(*), optional, intent(IN)::  group      !< Group name.
 character(*), optional, intent(IN)::  switch     !< Switch name.
 character(*), optional, intent(IN)::  switch_ab  !< Abbreviated switch name.
 character(*), optional, intent(IN)::  help       !< Help message describing the CLA.
