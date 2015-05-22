@@ -1,6 +1,6 @@
 FLAP fully supports nested (sub)commands or groups of command line arguments. For example `git` has many (sub)commands, `git commit [commit-options], git tag [tag-options] ...`. In the FLAP nomenclature (sub)commands are named `group` (of Command Line Arguments).
 
-Add a group of CLAs can be done with 2 wasy (direct or indirect):
+Add a group of CLAs can be done with 2 ways (direct or indirect):
 
 - add explicitly a new group, `call cli%add_group(...)`;
 - add a new CLA into a group not yet defined, `call cli%add(group='new',switch='--mount',...)`.
