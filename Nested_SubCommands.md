@@ -9,7 +9,7 @@ where `cli` is the defined command line interface, e.g. `type(Type_Command_Line_
 
 In the second case, if the group **new** is not yet defined it is created on the fly and the CLA is added to it.
 
-The complete signature of the two methods are
+#### Add a new group
 
 ```fortran
   call cli%add_group(help,description,group)
@@ -23,6 +23,8 @@ where
   character(*),           intent(IN):: group       !< Name of the grouped CLAs.
 ```
 The dummy arguments should be auto-explicative. Note that the help dummy argument is used for printing a pretty help message explaining the group usage, thus should be always provided.
+
+#### Add a CLA to a not yet defined group
 
 ```fortran
   call cli%add(pref,group,switch,switch_ab,help,required,positional,position,act,def,nargs,choices,error)
