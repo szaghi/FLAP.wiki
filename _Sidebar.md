@@ -3,7 +3,7 @@
 * [[About]]
 * [[Main features]]
 * [[Todos]]
-* [[Copyrights|LICENSE.gpl3]]
+* [[Copyrights]]
 
 **[[Download and Compile|Download-compile]]**
 
