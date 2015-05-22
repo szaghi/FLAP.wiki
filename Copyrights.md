@@ -1,3 +1,8 @@
+[![License](https://img.shields.io/badge/license-GNU%20GeneraL%20Public%20License%20v3,%20GPLv3-blue.svg)]()
+[![License](https://img.shields.io/badge/license-BSD2-red.svg)]()
+[![License](https://img.shields.io/badge/license-BSD3-red.svg)]()
+[![License](https://img.shields.io/badge/license-MIT-red.svg)]()
+
 FLAP is an open source project, it is distributed under a multi-licensing system:
 
 + for FOSS projects:
