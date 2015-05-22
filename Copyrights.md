@@ -8,3 +8,5 @@ FLAP is an open source project, it is distributed under a multi-licensing system
   - [MIT](http://opensource.org/licenses/MIT), read [[FLAP-MIT|LICENSE.mit]].
 
 Anyone is interest to use, to develop or to contribute to FLAP is welcome, feel free to select the license that best match your soul!
+
+The authors know that the above licensing system could be redundant. However, it has been chosen to allow the most permissive library's usage possible, we just want to say: *do whatever you want to* with this code.
