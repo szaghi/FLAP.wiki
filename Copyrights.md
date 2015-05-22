@@ -11,5 +11,5 @@ Anyone is interest to use, to develop or to contribute to FLAP is welcome, feel 
 
 The authors know that the above licensing system could be redundant. However, it has been chosen to allow the most permissive library's usage possible, we just want to say
 
-##### do whatever you want to
-with this code
+##### Do whatever you want to
+with this code, we do not mind about that!
