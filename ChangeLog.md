@@ -1,10 +1,12 @@
 # Change Log
 
-## [Unreleased](https://github.com/szaghi/FLAP/tree/HEAD)
+## [v0.2.0](https://github.com/szaghi/FLAP/tree/v0.2.0) (2015-05-26)
 
-[Full Changelog](https://github.com/szaghi/FLAP/compare/v0.1.0...HEAD)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v0.1.0...v0.2.0)
 
 **Implemented enhancements:**
+
+- Add mutually exsclusive option for groups of CLAs [\#29](https://github.com/szaghi/FLAP/issues/29)
 
 - Support nested subcommands or groups of commands or [\#10](https://github.com/szaghi/FLAP/issues/10)
 
@@ -15,6 +17,10 @@
 - Bug when parsing? [\#24](https://github.com/szaghi/FLAP/issues/24)
 
 - Reduce the number cycles when parsing [\#23](https://github.com/szaghi/FLAP/issues/23)
+
+- Correct the taste wiki page [\#20](https://github.com/szaghi/FLAP/issues/20)
+
+- Correct requirements wiki page [\#19](https://github.com/szaghi/FLAP/issues/19)
 
 - Change licensing system [\#15](https://github.com/szaghi/FLAP/issues/15)
 
