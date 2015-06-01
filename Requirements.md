@@ -1,5 +1,5 @@
 ### Requirements for compiling FLAP
-FLAP is written in pure Fortran (standard 2003+). It relies on 3 auxiliary modules that are shipped within FLAP.
+FLAP is written in pure Fortran (standard 2003+). It relies on 2 modules (an auxiliary and the main one) and some testing program that are shipped within FLAP project, see [[Download]] page.
 
 You need:
 
@@ -9,7 +9,7 @@ You need:
 FLAP is developed on a GNU/Linux architecture. For Windows architecture there is no support, however it should be work out-of-the-box.
 
 #### Compiler Support
-[![Compiler](https://img.shields.io/badge/GNU%20Gfortran%20Compiler-build%20fail%20with%20v4.9.x-orange.svg)]()
+[![Compiler](https://img.shields.io/badge/GNU%20Gfortran%20Compiler-build%20pass%20with%20v4.9.2+-brightgreen.svg)]()
 
 [![Compiler](https://img.shields.io/badge/Intel%20Fortran%20Compiler-build%20pass%20with%20v12.x+-brightgreen.svg)]()
 

@@ -1,52 +1,36 @@
 To start using FLAP and declaring your CLI, you must import its main module:
 ```fortran
-...
 USE Data_Type_Command_Line_Interface
-...
+```
 
+This module exposes only one object, namely `Type_Command_Line_Interface`.
+
+To start using FLAP you must obviously define a CLI object:
+
+```fortran
 type(Type_Command_Line_Interface):: CLI
 ```
+
 Now that you have your CLI declared you can start using it. The API to handle it follows.
 
 ### <a name="API"></a>API
-The main CLI object, that is the only one you must know, is __Type_Command_Line_Interface__
-```fortran
-type, public:: Type_Command_Line_Interface
-  integer(I4P)::                                  Na          = 0_I4P !< Number of CLA.
-  integer(I4P)::                                  Na_required = 0_I4P !< Number of command line arguments that CLI requires.
-  integer(I4P)::                                  Na_optional = 0_I4P !< Number of command line arguments that are optional for CLI.
-  type(Type_Command_Line_Argument), allocatable:: cla(:)              !< CLA list [1:Na].
-  character(len=:), allocatable::                 progname            !< Program name.
-  character(len=:), allocatable::                 version             !< Program version.
-  character(len=:), allocatable::                 help                !< Help message introducing the CLI usage.
-  character(len=:), allocatable::                 examples(:)         !< Examples of correct usage.
-  logical::                                       disable_hv = .false.!< Disable automatic inserting of 'help' and 'version' CLAs.
-  contains
-    procedure:: free                                ! Procedure for freeing dynamic memory.
-    procedure:: init                                ! Procedure for initializing CLI.
-    procedure:: add                                 ! Procedure for adding CLA to CLAs list.
-    procedure:: check                               ! Procedure for checking CLAs data consistenc.
-    procedure:: passed                              ! Procedure for checking if a CLA has been passed.
-    procedure:: parse                               ! Procedure for parsing Command Line Interfaces.
-    generic::   get => get_cla_cli,get_cla_list_cli ! Procedure for getting CLA value(s) from CLAs list parsed.
-    final::     finalize                            ! Procedure for freeing dynamic memory when finalizing.
-    ! operators overloading
-    generic:: assignment(=) => assign_cli
-    ! private procedures
-    procedure,              private:: get_cla_cli
-    procedure,              private:: get_cla_list_cli
-    procedure, pass(self1), private:: assign_cli
-endtype Type_Command_Line_Interface
-```
-Fews methods are provided within this derived type:
 
-+ _free_ for freeing the CLI memory;
-+ _init_ for initializing CLI with user defined help messages;
-+ _add_ for adding a CLA to the CLI;
-+ _check_ for checking the CLAs definition consistency;
-+ _passed_ for checking is a particular CLA has been actually passed;
-+ _parse_ for parsing all passed CLAs accordingly to the list previously defined for building up the CLI;
-+ _get_ for returning a particular CLA value and storing it into user-defined variable.
+The main CLI object, that is the only one you must know, is a __Type_Command_Line_Interface__ object. It has all attributes defined as *private*, thus you should not care about them. The interaction with the library is safely performed by means of only the public methods that are:
+
++ *free*, completely free CLI memory;
++ *init*, initialize CLI;
++ *add_group*, add group of CLAs, i.e. add command;
++ *add*, add CLA;
++ *passed*, inquire if CLA has been passed;
++ *defined_group*, inquire if group of CLAs has been defined;
++ *defined*, inquire if CLA has been defined;
++ *set_mutually_exclusive_groups*, set two group of CLAs as mutually exclusive;
++ *run_command*, inquire if group of CLAs has been *run*, e.g. called;
++ *parse*, parse the Command Line Interfaces;
++ *get*, retrieve CLA value(s);
++ *print_usage*, print correct usage of CLI;
++ *print_examples*, print examples (if any) of correct usage of CLI;
++ *print_epilog*, print epilogue message, if any.
 
 Essentially, for building up and using a minimal CLI you should follow the 4 steps:
 
@@ -73,4 +57,130 @@ call cli%get(switch='-o',val=OutputFilename,error=error)
 ```
 _OutputFilename_ and _error_ being previously defined variables.
 
-Optionally you can initialize CLI with custom help messages by means of _init_ method.
+#### CLI Methods API
+
+Assuming that you have stated:
+
+```fortran
+USE Data_Type_Command_Line_Interface
+type(Type_Command_Line_Interface):: CLI
+```
+the following are the complete APIs of all CLI methods
+
+##### *free*
+Signature
+
+```fortran
+call CLI%free
+```
+
+###### Meaning
+Free (destroy) all your defined CLI options.
+
+##### *init*
+Signature
+
+```fortran
+call CLI%init(progname,version,help,description,license,authors,examples,epilog,disable_hv)
+```
+
+###### Meaning
+Initialize your CLI. All dummy arguments are optionals.
+
+###### Dummy arguments
+```fortran
+character(*), optional, intent(IN):: progname     !< Program name.
+character(*), optional, intent(IN):: version      !< Program version.
+character(*), optional, intent(IN):: help         !< Help message introducing the CLI usage.
+character(*), optional, intent(IN):: description  !< Detailed description message introducing the program.
+character(*), optional, intent(IN):: license      !< License description.
+character(*), optional, intent(IN):: authors      !< Authors list.
+character(*), optional, intent(IN):: examples(1:) !< Examples of correct usage.
+character(*), optional, intent(IN):: epilog       !< Epilog message.
+logical,      optional, intent(IN):: disable_hv   !< Disable automatic inserting of 'help' and 'version' CLAs.
+```
+
+##### *add_group*
+Signature
+
+```fortran
+
+```
+
+##### *add*
+Signature
+
+```fortran
+
+```
+
+##### *passed*
+Signature
+
+```fortran
+
+```
+
+##### *defined_group*
+Signature
+
+```fortran
+
+```
+
+##### *defined*
+Signature
+
+```fortran
+
+```
+
+##### *set_mutually_exclusive_groups*
+Signature
+
+```fortran
+
+```
+
+##### *run_command*
+Signature
+
+```fortran
+
+```
+
+##### *parse*
+Signature
+
+```fortran
+
+```
+
+##### *get*
+Signature
+
+```fortran
+
+```
+
+##### *print_usage*
+Signature
+
+```fortran
+
+```
+
+##### *print_examples*
+Signature
+
+```fortran
+
+```
+
+##### *print_epilog*
+Signature
+
+```fortran
+
+```
+
