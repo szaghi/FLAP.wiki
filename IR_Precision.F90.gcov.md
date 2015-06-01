@@ -2,10 +2,10 @@
 
 |Metrics Analysis|||
 | --- | --- | --- |
-|Number of executable lines                     |322||
+|Number of executable lines                     |325||
 |Number of executed lines                       |35|11%|
-|Number of unexecuted lines                     |287|89%|
-|Number of average hits per executed lines      |8||
+|Number of unexecuted lines                     |290|89%|
+|Number of average hits per executed lines      |10||
 |Number of procedures                           |3||
 |Number of executed procedures                  |0|0%|
 |Number of unexecuted procedures                |3|100%|
