@@ -28,8 +28,6 @@
   + [[CLI-Method-parse]]
   + [[CLI-Method-get]]
   + [[CLI-Method-print_usage]]
-  + [[CLI-Method-print_examples]]
-  + [[CLI-Method-print_epilog]]
 * [[Dig-deeper]]
   + [[Custom-CLI-help-message]]
   + [[Adding-CLA-to-CLI]]

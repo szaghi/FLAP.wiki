@@ -4,6 +4,10 @@
 
 [Full Changelog](https://github.com/szaghi/FLAP/compare/v0.4.0...HEAD)
 
+**Implemented enhancements:**
+
+- Generate man pages [\#22](https://github.com/szaghi/FLAP/issues/22)
+
 **Closed issues:**
 
 - Correct WIKI: Requirement page wrong number of modules shipped [\#32](https://github.com/szaghi/FLAP/issues/32)

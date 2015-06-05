@@ -64,8 +64,6 @@ the following are the complete APIs of all public CLI methods
 + [[parse|CLI-Method-parse]]
 + [[get|CLI-Method-get]]
 + [[print_usage|CLI-Method-print_usage]]
-+ [[print_examples|CLI-Method-print_examples]]
-+ [[print_epilog|CLI-Method-print_epilog]]
 
 #### Public Attributes
 
