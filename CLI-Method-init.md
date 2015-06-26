@@ -24,8 +24,8 @@ logical,      optional, intent(IN):: disable_hv   !< Disable automatic inserting
 The default values of them are:
 
 ```fortran
-progname=''
-version=''
+progname='program'
+version='unknown'
 help='usage: '
 description=''
 license=''
