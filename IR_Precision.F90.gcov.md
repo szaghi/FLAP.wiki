@@ -2,10 +2,10 @@
 
 |Metrics Analysis|||
 | --- | --- | --- |
-|Number of executable lines                     |325||
-|Number of executed lines                       |35|11%|
-|Number of unexecuted lines                     |290|89%|
-|Number of average hits per executed lines      |10||
+|Number of executable lines                     |409||
+|Number of executed lines                       |43|11%|
+|Number of unexecuted lines                     |366|89%|
+|Number of average hits per executed lines      |17||
 |Number of procedures                           |3||
 |Number of executed procedures                  |0|0%|
 |Number of unexecuted procedures                |3|100%|
@@ -16,9 +16,9 @@
 
 #### Unexecuted procedures
 
- + *subroutine* **check_endian**
- + *subroutine* **IR_init**
- + *subroutine* **IR_Print**
+ + *subroutine* **check_endian**, line 269
+ + *subroutine* **IR_init**, line 1494
+ + *subroutine* **IR_Print**, line 1518
 
 #### Executed procedures
 
