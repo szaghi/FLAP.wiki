@@ -60,8 +60,8 @@ The following rules apply:
 + `nargs` must be used for list-valued argument; the number of elements of the list can be:
   + prefixed if `nargs` is set equal to a positive integer, e.g. `nargs='3'`; in this case the `get` method must be used to retrieve the CLA value and it must be invoked with an allocated (or static/automatic) array;
   + runtime determined; in this case the `get_varying` method must be used to retrieve the CLA value and it must be invoked with an allocatable array; this case is selected if:
-    + `nargs='+'` meaning that the list as at least 1 element (not yet implemented);
-    + `nargs='*'` meaning that the list can be also empty.
+    + `nargs='+'` meaning that the list must have at least 1 element;
+    + `nargs='*'` meaning that the list can have any size, it can be even empty.
 
 When a CLA is added a self-consistency-check is performed, e.g. it is checked if an optional CLA has a default value or if one of _position_ and _switch_ has been passed. In case the self-consistency-check fails an error code is returned and an error message is printed to _stderr_.
 
