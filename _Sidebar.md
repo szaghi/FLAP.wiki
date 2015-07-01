@@ -27,6 +27,7 @@
   + [[CLI-Method-run_command]]
   + [[CLI-Method-parse]]
   + [[CLI-Method-get]]
+  + [[CLI-Method-get_varying]]
   + [[CLI-Method-print_usage]]
 * [[Dig-deeper]]
   + [[Custom-CLI-help-message]]

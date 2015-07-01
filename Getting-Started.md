@@ -63,6 +63,7 @@ the following are the complete APIs of all public CLI methods
 + [[run_command|CLI-Method-run_command]]
 + [[parse|CLI-Method-parse]]
 + [[get|CLI-Method-get]]
++ [[get_varying|CLI-Method-get_varying]]
 + [[print_usage|CLI-Method-print_usage]]
 
 #### Public Attributes

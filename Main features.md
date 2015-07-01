@@ -6,7 +6,7 @@ FLAP is inspired by the python great module _argparse_, thus many features are t
   * [x] support boolean CLA;
   * [x] support positional CLA;
   * [x] support list of allowable values for defined CLA with automatic consistency check;
-  * [x] support multiple valued (list of values) CLA;
+  * [x] support multiple valued (list of values, aka list-valued) CLA;
   * [x] support mutually exclusive CLAs;
   * [x] self-consistency-check of CLA definition;
   * [x] support fake CLAs input from a string;

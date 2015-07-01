@@ -49,14 +49,19 @@ The following rules apply:
 + the `switch` or `switch_ab` must be always passed for non positional CLA. If one of them is omitted it is set equal to one passed.
 + for a positional CLA the `position` argument must be passed.
 + the possible actions of CLA are (all actions definitions are case insensitive):
-    + `act=store`, the CLA stores a value that must be passed after the CLA switch for named CLA;
+    + `act=store`, the CLA stores a value(s) that must be passed after the CLA switch for named CLA;
     + `act=store_true`, the CLA stores `.true.`;
     + `act=store_false`, the CLA stores `.false.`;
     + `act=print_help`, the CLA triggers the printing of the help message that is built with the help messages of all defined CLAs and the help message of CLI;
     + `act=print_version`, the CLA triggers the printing the program version; if the version is not defined when the CLI is initialized the message will contain `version unknown`.
 + if `required` is set to `.false.` a default value must be defined, even if it is a null string;
 + no matter the type of CLA value is (real, integer, etc...) the definition of default value for an optional CLA must be always a string, e.g. `def='1'` or `def='1.0'`; the actual type casting is performed when the CLA value is gotten by means of the `get` method: the type casting is performed by means of the actual type (and kind) of the variable used for storing CLA value;
-+ `choices` must be a comma-separated list of allowable values and if it has been specified the passed value is checked to be consistent with this list when the _get_ method is invoked: an error code is returned and if the value is not into the specified range an error message is printed to _stderr_. However the value of CLA is not modified and it is equal to the passed value.
++ `choices` must be a comma-separated list of allowable values and if it has been specified the passed value is checked to be consistent with this list when the _get_ method is invoked: an error code is returned and if the value is not into the specified range an error message is printed to _stderr_. However the value of CLA is not modified and it is equal to the passed value;
++ `nargs` must be used for list-valued argument; the number of elements of the list can be:
+  + prefixed if `nargs` is set equal to a positive integer, e.g. `nargs='3'`; in this case the `get` method must be used to retrieve the CLA value and it must be invoked with an allocated (or static/automatic) array;
+  + runtime determined; in this case the `get_varying` method must be used to retrieve the CLA value and it must be invoked with an allocatable array; this case is selected if:
+    + `nargs='+'` meaning that the list as at least 1 element (not yet implemented);
+    + `nargs='*'` meaning that the list can be also empty.
 
 When a CLA is added a self-consistency-check is performed, e.g. it is checked if an optional CLA has a default value or if one of _position_ and _switch_ has been passed. In case the self-consistency-check fails an error code is returned and an error message is printed to _stderr_.
 
@@ -80,6 +85,24 @@ call cli%add(switch='--integer',                   &
              def='1',                              &
              choices='1,3,5',                      &
              exclude='-ie',                        &
+             error=error)
+...
+call cli%add(switch='--dynamic-list',                   &
+             switch_ab='-dl',                           &
+             help='Runtime varying integer input list', &
+             required=.false.,                          &
+             act='store',                               &
+             nargs='*',                                 &
+             def='1 2 3',                               &
+             error=error)
+...
+call cli%add(switch='--list',                    &
+             switch_ab='-l',                     &
+             help='Prefixed integer input list', &
+             required=.false.,                   &
+             act='store',                        &
+             nargs='4',                          &
+             def='1 2 3 4',                      &
              error=error)
 ...
 ```
