@@ -49,7 +49,12 @@ The following rules apply:
 + the `switch` or `switch_ab` must be always passed for non positional CLA. If one of them is omitted it is set equal to one passed.
 + for a positional CLA the `position` argument must be passed.
 + the possible actions of CLA are (all actions definitions are case insensitive):
-    + `act=store`, the CLA stores a value(s) that must be passed after the CLA switch for named CLA;
+    + `act=store`, the CLA stores value(s) that must be passed after the CLA switch for named CLA;
+    + `act=store*`, the CLA stores value (only single value) that can be passed after the CLA switch name; the following rules hold:
+        + it is not allowed for positional CLA;
+        + it is not allowed for list valued CLA, i.e. passing `nargs`;
+        + it is not allowed for environment variable CLA;
+        + a default value is mandatory;
     + `act=store_true`, the CLA stores `.true.`;
     + `act=store_false`, the CLA stores `.false.`;
     + `act=print_help`, the CLA triggers the printing of the help message that is built with the help messages of all defined CLAs and the help message of CLI;
@@ -58,10 +63,16 @@ The following rules apply:
 + no matter the type of CLA value is (real, integer, etc...) the definition of default value for an optional CLA must be always a string, e.g. `def='1'` or `def='1.0'`; the actual type casting is performed when the CLA value is gotten by means of the `get` method: the type casting is performed by means of the actual type (and kind) of the variable used for storing CLA value;
 + `choices` must be a comma-separated list of allowable values and if it has been specified the passed value is checked to be consistent with this list when the _get_ method is invoked: an error code is returned and if the value is not into the specified range an error message is printed to _stderr_. However the value of CLA is not modified and it is equal to the passed value;
 + `nargs` must be used for list-valued argument; the number of elements of the list can be:
-  + prefixed if `nargs` is set equal to a positive integer, e.g. `nargs='3'`; in this case the `get` method must be used to retrieve the CLA value and it must be invoked with an allocated (or static/automatic) array;
+  + compiletime determined if `nargs` is set equal to a positive integer, e.g. `nargs='3'`; in this case the `get` method must be used to retrieve the CLA value and it must be invoked with an allocated (or static/automatic) array;
   + runtime determined; in this case the `get_varying` method must be used to retrieve the CLA value and it must be invoked with an allocatable array; this case is selected if:
     + `nargs='+'` meaning that the list must have at least 1 element;
     + `nargs='*'` meaning that the list can have any size, it can be even empty.
++ is `envvar=name_of_your_environment_variable` is passed the CLA will try to infer the CLA value by the following logic:
+  + if a value is passed after the CLA name it overrides the default value and the eventual environment value;
+  + if no value is passed after the CLA name the value is first retrieved from the eventual environment value and if it is not set it is obtained from an eventual default value;
+  + an envvar CLA must be a named CLA;
+  + an envvar CLA must has `action=store`;
+  + an envvar CLA must not be a list valued CLA;
 
 When a CLA is added a self-consistency-check is performed, e.g. it is checked if an optional CLA has a default value or if one of _position_ and _switch_ has been passed. In case the self-consistency-check fails an error code is returned and an error message is printed to _stderr_.
 
