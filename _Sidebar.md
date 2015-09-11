@@ -35,6 +35,7 @@
   + [[CLI-parsing]]
   + [[Getting-CLAs-values-from-parsed-CLI]]
   + [[Nested_SubCommands]]
+  + [[Error-codes]]
 * [[Testing-Program]]
 * [API documentations](http://szaghi.github.io/FLAP/index.html)
 

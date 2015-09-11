@@ -1,16 +1,16 @@
-As a practical example of FLAP usage a testing program named __Test_Driver__ is provided. You can compile with Fortran compiler supporting modern standards (2003+). Note that the dependency hierarchy of modules USE statement must be respected in order to successfully compile the program. If you are tired by frustrating usage of makefiles & co. you can try [FoBiS.py](https://github.com/szaghi/FoBiS) for building the program. A _fobos_ file is provided with FLAP, see the [[Compiling instructions|Compile]].
+As a practical example of FLAP usage a testing program named __test_basic__ is provided. You can compile with Fortran compiler supporting modern standards (2003+). Note that the dependency hierarchy of modules USE statement must be respected in order to successfully compile the program. If you are tired by frustrating usage of makefiles & co. you can try [FoBiS.py](https://github.com/szaghi/FoBiS) for building the program. A _fobos_ file is provided with FLAP, see the [[Compiling instructions|Compile]].
 
 After the testing program has been compiled, try it without arguments, i.e. from FLAP root directory type
 ```bash
-./Test_Driver/Test_Driver
+./tests/test_basic
 ```
 You should read something like
 ```bash
-+--> Test_Driver, a testing program for FLAP library
++--> test_basic, a testing program for FLAP library
 +--> Parsing Command Line Arguments
 |--> Error: the Command Line Interface requires at least 1 arguments to be passed whereas only 0 have been!
 |--> The Command Line Interface (CLI) has the following options
-|-->   Test_Driver  [value] --string value [--integer value] [--real value] [--boolean] [--boolean_val value] [--integer_list value#1 value#2 value#3] [--help] [--version]
+|-->   test_basic  [value] --string value [--integer value] [--real value] [--boolean] [--boolean_val value] [--integer_list value#1 value#2 value#3] [--help] [--version]
 |--> Each Command Line Argument (CLA) has the following meaning:
 |-->   [value]
 |-->     Positional real input
@@ -41,22 +41,22 @@ You should read something like
 |-->     Print version
 |-->     It is a optional CLA
 |--> Usage examples:
-|-->   -) Test_Driver -s 'Hello FLAP'
-|-->   -) Test_Driver -s 'Hello FLAP' -i -2 # printing error...
-|-->   -) Test_Driver -s 'Hello FLAP' -i 3 -r 33.d0
-|-->   -) Test_Driver -s 'Hello FLAP' -integer_list 10 -3 87
-|-->   -) Test_Driver 33.0 -s 'Hello FLAP' -i 5
-|-->   -) Test_Driver -string 'Hello FLAP' -boolean
+|-->   -) test_basic -s 'Hello FLAP'
+|-->   -) test_basic -s 'Hello FLAP' -i -2 # printing error...
+|-->   -) test_basic -s 'Hello FLAP' -i 3 -r 33.d0
+|-->   -) test_basic -s 'Hello FLAP' -integer_list 10 -3 87
+|-->   -) test_basic 33.0 -s 'Hello FLAP' -i 5
+|-->   -) test_basic -string 'Hello FLAP' -boolean
 ```
 Notice that an error is echoed: the signature of the program CLI require at least one argument! As a matter of fact, the `--string value` argument is not enclosed into brackets thus means that it a **required** argument. Now run the program with at least the `--string` argument
 ```bash
-./Test_Driver/Test_Driver --string 'Hi all!' -i 3
+./tests/test_basic --string 'Hi all!' -i 3
 ```
 You should read something like
 ```bash
-+--> Test_Driver, a testing program for FLAP library
++--> test_basic, a testing program for FLAP library
 +--> Parsing Command Line Arguments
-+--> Your Test_Driver calling has the following arguments values:
++--> Your test_basic calling has the following arguments values:
 |--> String          input = Hi all!
 |--> Real            input = +0.100000000000000E+001
 |--> Integer         input = +3
@@ -70,11 +70,11 @@ You should read something like
 ```
 Now let us test some interesting features. What happen if we pass a wrong value for the `--integer` argument?
 ```bash
-./Test_Driver/Test_Driver --string 'I am wrong integer!' -i 2
+./tests/test_basic --string 'I am wrong integer!' -i 2
 ```
 You should read something like
 ```bash
-+--> Test_Driver, a testing program for FLAP library
++--> test_basic, a testing program for FLAP library
 +--> Parsing Command Line Arguments
 |--> Error: the value of CLA "--integer" must be chosen in: (1,3,5) but "+2" has been passed!
 ```
