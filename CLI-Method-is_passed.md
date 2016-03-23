@@ -1,8 +1,8 @@
-#### *passed*
+#### *is_passed*
 Signature
 
 ```fortran
-is_passed = CLI%passed(group,switch,position)
+is_passed = cli%is_passed(group, switch, position)
 ```
 
 ##### Meaning
@@ -10,9 +10,9 @@ Inquire if a CLA has been actually passed to CLI. All dummy arguments are option
 
 ##### Dummy arguments
 ```fortran
-character(*), optional, intent(IN):: group    !< Name of group (command) of CLA.
-character(*), optional, intent(IN):: switch   !< Switch name.
-integer(I4P), optional, intent(IN):: position !< Position of positional CLA.
+character(*), optional, intent(in) :: group    !< Name of group (command) of CLA.
+character(*), optional, intent(in) :: switch   !< Switch name.
+integer(I4P), optional, intent(in) :: position !< Position of positional CLA.
 ```
 
 The following rules apply:
@@ -25,20 +25,19 @@ The following rules apply:
 Must be used for inquiring if a CLA has been passed to CLI
 
 ```fortran
-USE Data_Type_Command_Line_Interface
-...
-type(Type_Command_Line_Interface):: CLI
-logical::                           is_passed
-...
-! define CLI
-call CLI%init(...)
-...
-is_passed = CLI%passed(group='commit',switch='-m')
+use flap
+
+type(command_line_interface):: cli
+logical::                      is_passed
+
+call cli%init(...)
+call cli%add(...)
+call cli%parse(...)
+
+is_passed = cli%is_passed(group='commit', switch='-m')
 if (is_passed) then
   ! do your job with commit message
 endif
 ! or inquire on the fly
-
-if (CLI%passed(switch='--integer')) print "(A)", ' Integer value has been passed!'
-...
+if (cli%is_passed(switch='--integer')) print "(A)", ' Integer value has been passed!'
 ```

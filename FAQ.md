@@ -4,14 +4,13 @@ After initializing and constructing a command line interface object, call the `s
 
 ```fortran
 program MY_PROGRAM
-  USE IR_Precision                    , only: I4P                         ! Integers and reals precision definition.
-  USE Data_Type_Command_Line_Interface, only: Type_Command_Line_Interface ! Definition of Type_Command_Line_Interface.
+  use IR_Precision, only : I4P                    ! Integers and reals precision definition.
+  use flap,         only : command_line_interface ! Definition of command_line_interface type.
   implicit none
   integer(I4P) :: error
-  type(Type_Command_Line_Interface) :: cli
-  ! initialize and construct your CLI with the Type_Command_Line_Interface methods
+  type(command_line_interface) :: cli
+  ! initialize and construct your CLI with the command_line_interface methods
   ! do other things
-  call cli%save_man_page(error=error,man_file='MY_PROGRAM.1')
-  ! ...
+  call cli%save_man_page(error=error, man_file='MY_PROGRAM.1')
 end program
 ```

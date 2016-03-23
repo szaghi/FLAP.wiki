@@ -2,15 +2,15 @@
 Signature
 
 ```fortran
-is_run =  CLI%run_command(group)
+is_run =  cli%run_command(group)
 ```
 
 ##### Meaning
-Inquire if a CLAs group (command) has been actually passed to the CLI.
+Inquire if a CLAs group (a command) has been actually passed to the CLI.
 
 ##### Dummy arguments
 ```fortran
-character(*), intent(IN):: group !< Name of group (command) of CLA.
+character(*), intent(in) :: group !< Name of group (command) of CLA.
 ```
 
 Note that this is a pure function.
@@ -19,17 +19,16 @@ Note that this is a pure function.
 Must be used for inquiring if a CLAs group (command) has been actually passed to the CLI
 
 ```fortran
-USE Data_Type_Command_Line_Interface
-...
-type(Type_Command_Line_Interface):: CLI
-logical::                           is_passed
-...
+use flap
+
+type(command_line_interface):: cli
+
 ! define CLI
-call CLI%init(...)
-...
-is_passed = CLI%run_command(group='commit')
-if (is_passed) then
+call clI%init(...)
+call clI%add(...)
+call clI%parse(...)
+
+if (cli%run_command(group='commit')) then
   ! do your commit stuffs
 endif
-...
 ```

@@ -1,10 +1,7 @@
 FLAP is a module library.
-The main core of FLAP is currently composed by one module, namely  __Data_Type_Command_Line_Interface.f90__, where two derived types are defined:
+The main core of FLAP is currently composed by one module, namely  `flap.f90`, where one class is exposed, **command_line_interface**
 
-1. __Type_Command_Line_Argument__;
-2. __Type_Command_Line_Interface__.
-
-The first one is a (private) back-end handling CLAs while the latter is the (public) front-end providing all you need to handle your CLI. A testing program __Test_Driver__ is provided showing a basic example of FLAP usage.
+This *class* provides all you need to handle your CLI. To start using FLAP follow your preferred path among the following:
 
 | Examples                  | Getting Started     | Advanced topics | Test Driver         | API Documentation                                       |
 |---------------------------|---------------------|-----------------|---------------------|---------------------------------------------------------|

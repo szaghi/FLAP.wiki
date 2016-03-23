@@ -2,7 +2,7 @@
 Signature
 
 ```fortran
-call CLI%get_varying(pref, group, switch, position, error, val)
+call cli%get_varying(val, pref, group, switch, position, error)
 ```
 
 ##### Meaning
@@ -10,12 +10,12 @@ Get (retrieve) CLA list value(s) with varying list-size from CLAs values previou
 
 ##### Dummy arguments
 ```fortran
-character(*), optional, intent(IN)::  pref     !< Prefixing string.
-character(*), optional, intent(IN)::  group    !< Name of group (command) of CLAs.
-character(*), optional, intent(IN)::  switch   !< Switch name.
-integer(I4P), optional, intent(IN)::  position !< Position of positional CLA.
-integer(I4P), optional, intent(OUT):: error    !< Error trapping flag.
-class(*), allocatable,  intent(OUT):: val      !< CLA value.
+class(*), allocatable,  intent(out) :: val      !< CLA value.
+character(*), optional, intent(in)  :: pref     !< Prefixing string.
+character(*), optional, intent(in)  :: group    !< Name of group (command) of CLAs.
+character(*), optional, intent(in)  :: switch   !< Switch name.
+integer(I4P), optional, intent(in)  :: position !< Position of positional CLA.
+integer(I4P), optional, intent(out) :: error    !< Error trapping flag.
 ```
 
 Note that the dummy argument `val` is an allocatable array with `intent(OUT)` attribute, thus it is deallocated entering into the procedure.
@@ -39,19 +39,18 @@ The following rules apply:
 Must be used for getting (retrieving) a CLA value
 
 ```fortran
-USE Data_Type_Command_Line_Interface
-...
-type(Type_Command_Line_Interface):: CLI
-character(500), allocatable::       mylist(:)
-integer::                           error
-...
-! define and parse CLI
-call CLI%init(...)
-...
-call CLI%parse(...)
-...
+use flap
+
+type(command_line_interface):: cli
+character(500), allocatable::  mylist(:)
+integer::                      error
+
+call cli%init(...)
+call cli%add(...)
+call cli%parse(...)
+
 ! getting the actual CLAs value
-call CLI%get(group='commit',&
+call cli%get(group='commit',&
              switch='-m',   &
              val=mylist,    &
              error=error)
@@ -59,11 +58,10 @@ if (error/=0) then
   stop
 else
   print "(A)", "My list"
-  do l=1, size(mylist)
+  do l=1, size(mylist, dim=1)
     print "(A)", mylist(l)
   enddo
 endif
-...
 ```
 
-For trapping errors the dummy argument `error` can be used. The complete errors values are listed in [[Errors-values]].
+For trapping errors the dummy argument `error` can be used. The complete errors values are listed in [[Errors-codes]].

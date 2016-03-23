@@ -1,8 +1,8 @@
-#### *defined*
+#### *is_defined*
 Signature
 
 ```fortran
-is_defined =  CLI%defined(group,switch)
+is_defined =  cli%is_defined(group, switch)
 ```
 
 ##### Meaning
@@ -10,8 +10,8 @@ Inquire if a CLA has been defined into the CLI.
 
 ##### Dummy arguments
 ```fortran
-character(*), optional, intent(IN):: group  !< Name of group (command) of CLAs.
-character(*),           intent(IN):: switch !< Switch name.
+character(*), optional, intent(in) :: group  !< Name of group (command) of CLAs.
+character(*),           intent(in) :: switch !< Switch name.
 ```
 
 Note that this is a pure function.
@@ -26,17 +26,17 @@ The following rules apply:
 Must be used for inquiring if a CLA has been defined into the CLI
 
 ```fortran
-USE Data_Type_Command_Line_Interface
-...
-type(Type_Command_Line_Interface):: CLI
-logical::                           is_defined
-...
-! define CLI
-call CLI%init(...)
-...
-is_defined = CLI%defined(group='commit',switch='-m')
+use flap
+
+type(command_line_interface):: cli
+logical::                      is_defined
+
+call cli%init(...)
+call cli%add(...)
+call cli%parse(...)
+
+is_defined = cli%is_defined(group='commit', switch='-m')
 if (is_defined) then
   ! do your job with commit command message, e.g. check if it has been actually passed...
 endif
-...
 ```

@@ -2,7 +2,7 @@
 Signature
 
 ```fortran
-call CLI%get(pref,group,switch,position,error,val)
+call cli%get(val, pref, group, switch, position, error)
 ```
 
 ##### Meaning
@@ -10,12 +10,12 @@ Get (retrieve) CLA (single or list) value(s) from CLAs values previously parsed.
 
 ##### Dummy arguments
 ```fortran
-character(*), optional, intent(IN)::    pref     !< Prefixing string.
-character(*), optional, intent(IN)::    group    !< Name of group (command) of CLAs.
-character(*), optional, intent(IN)::    switch   !< Switch name.
-integer(I4P), optional, intent(IN)::    position !< Position of positional CLA.
-integer(I4P), optional, intent(OUT)::   error    !< Error trapping flag.
-class(*),               intent(INOUT):: val      !< CLA value.
+class(*),               intent(inout) :: val      !< CLA value.
+character(*), optional, intent(in)    :: pref     !< Prefixing string.
+character(*), optional, intent(in)    :: group    !< Name of group (command) of CLAs.
+character(*), optional, intent(in)    :: switch   !< Switch name.
+integer(I4P), optional, intent(in)    :: position !< Position of positional CLA.
+integer(I4P), optional, intent(out)   :: error    !< Error trapping flag.
 ```
 
 Note that for list values (array) CLA the dummy argument `val` is not a scalar, but an assumed shape array.
@@ -43,19 +43,18 @@ The following rules apply:
 Must be used for getting (retrieving) a CLA value
 
 ```fortran
-USE Data_Type_Command_Line_Interface
-...
-type(Type_Command_Line_Interface):: CLI
-character(500)::                    commit_message
-integer::                           error
-...
-! define and parse CLI
-call CLI%init(...)
-...
-call CLI%parse(...)
-...
+use flap
+
+type(command_line_interface):: cli
+character(500)::               commit_message
+integer::                      error
+
+call cli%init(...)
+call cli%add(...)
+call cli%parse(...)
+
 ! getting the actual CLAs value
-call CLI%get(group='commit',&
+call cli%get(group='commit',&
              switch='-m',   &
              val=commit_message,&
              error=error)
@@ -64,7 +63,6 @@ if (error/=0) then
 else
   print "(A)", commit_message
 endif
-...
 ```
 
-For trapping errors the dummy argument `error` can be used. The complete errors values are listed in [[Errors-values]].
+For trapping errors the dummy argument `error` can be used. The complete errors values are listed in [[Errors-codes]].
