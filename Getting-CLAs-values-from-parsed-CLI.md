@@ -8,12 +8,13 @@ call cli%get(position=1, val=prval, error=err)
 ```
 where _rval_ and _prval_ are two previously defined variables. Currently, the _val_ variable can be only of types _integer_, _real_, _logical_ and _character_. The complete API of _cli%get_ is the following:
 ```fortran
-call cli%get(val, pref, group, switch, position, error)
+call cli%get(val, pref, args, group, switch, position, error)
 ```
 where the signature of  _get_ is:
 ```fortran
 class(*),               intent(inout) :: val      !< CLA value.
 character(*), optional, intent(in)    :: pref     !< Prefixing string.
+character(*), optional, intent(in)    :: args     !< String containing command line arguments.
 character(*), optional, intent(in)    :: group    !< Name of group (command) of CLAs.
 character(*), optional, intent(in)    :: switch   !< Switch name.
 integer(I4P), optional, intent(in)    :: position !< Position of positional CLA.
@@ -23,16 +24,16 @@ The dummy arguments should be auto-explicative. Note that the _switch_ passed ca
 
 Note that for multiple valued (list) CLA, the _get_ method accept also array _val_:
 ```fortran
-character(*), optional, intent(IN)::    pref     !< Prefixing string.
-character(*), optional, intent(IN)::    switch   !< Switch name.
-integer(I4P), optional, intent(IN)::    position !< Position of positional CLA.
-class(*),               intent(INOUT):: val(1:)  !< CLA value.
-integer(I4P),           intent(OUT)::   error    !< Error trapping flag.
+character(*), optional, intent(in)::    pref     !< Prefixing string.
+character(*), optional, intent(in)::    switch   !< Switch name.
+integer(I4P), optional, intent(in)::    position !< Position of positional CLA.
+class(*),               intent(inout):: val(1:)  !< CLA value.
+integer(I4P),           intent(out)::   error    !< Error trapping flag.
 ```
 however, the _get_ method is invoked exactly with the same signature of single valued CLA as above: _get_ is a generic, user-friendly method that automatically handles both scalar and array _val_ variables.
 
 ### Getting CLA array values with varying length
-If you define a CLA having an unknown *a priori* number of arguments, i.e. you define a CLA with `cli%add(nargs='*')` or `cli%add(nargs='+')` (see [[]] for more details), you must use the `get_varying` method instead of the `get` one, e.g.
+If you define a CLA having an unknown *a priori* number of arguments, i.e. you define a CLA with `cli%add(nargs='*')` or `cli%add(nargs='+')` (see [[CLI-Method-get_varying]] for more details), you must use the `get_varying` method instead of the `get` one, e.g.
 ```fortran
 use flap
 

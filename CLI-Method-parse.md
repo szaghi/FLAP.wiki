@@ -35,3 +35,8 @@ call cli%parse(error=error) ; if (error/=0) stop
 ```
 
 For trapping errors the dummy argument `error` can be used. The complete errors values are listed in [[Errors-codes]].
+
+### Explicit call to parse is optional
+
+Note that the explicit call to the `parse` method is optional: the first time you will call the `get` method, the *parsed* status of
+the CLI is checked and, if necessary, it automatically calls the `parse` one.

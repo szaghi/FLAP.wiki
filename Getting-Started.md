@@ -28,13 +28,12 @@ type(command_line_interface):: cli
 ```fortran
 call cli%add(switch='-o', help='Output file name', def='myfile.md', error=error)
 ```
-more details on how declare a CLA are reported in the followings;
 
-###### 3. parse the actually passed command line arguments:
+###### 3. parse the actually passed command line arguments (optional):
 ```fortran
 call cli%parse(error=error)
 ```
-more details on parsing method are reported in the followings;
+This step is optional, namely the explicit call to `parse` method is optional: the first time you will call the `get` method the *parsed* status of the CLI is checked and, if necessary, the `parse` method is automatically called inside the `get` method.
 
 ###### 4. get parsed values and storing into user-defined variables:
 ```fortran

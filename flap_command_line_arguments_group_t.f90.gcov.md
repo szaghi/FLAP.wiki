@@ -2,14 +2,14 @@
 
 |Metrics|||
 | --- | --- | --- |
-|Number of executable lines          |247||
-|Number of executed lines            |192|78%|
-|Number of unexecuted lines          |55|22%|
-|Average hits per executed line      |727||
-|Number of procedures                |14||
-|Number of executed procedures       |13|93%|
+|Number of executable lines          |255||
+|Number of executed lines            |199|78%|
+|Number of unexecuted lines          |56|22%|
+|Average hits per executed line      |710||
+|Number of procedures                |15||
+|Number of executed procedures       |14|93%|
 |Number of unexecuted procedures     |1|7%|
-|Average hits per executed procedure |114||
+|Average hits per executed procedure |109||
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:wN&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=78%25%7c22%25)]()
@@ -17,18 +17,19 @@
 
 #### Unexecuted procedures
 
- + *subroutine* **clasg_assign_clasg**, line 554
+ + *subroutine* **clasg_assign_clasg**, line 578
 
 #### Executed procedures
 
- + *function* **is_defined**: tested **511** times
- + *subroutine* **check**: tested **348** times
- + *subroutine* **add**: tested **309** times
+ + *function* **is_defined**: tested **517** times
+ + *subroutine* **check**: tested **360** times
+ + *subroutine* **add**: tested **319** times
  + *subroutine* **free**: tested **105** times
  + *subroutine* **finalize**: tested **105** times
- + *subroutine* **is_required_passed**: tested **32** times
- + *subroutine* **parse**: tested **32** times
- + *subroutine* **check_m_exclusive**: tested **16** times
+ + *subroutine* **parse**: tested **36** times
+ + *subroutine* **is_required_passed**: tested **34** times
+ + *subroutine* **check_m_exclusive**: tested **18** times
+ + *subroutine* **sanitize_defaults**: tested **18** times
  + *function* **usage**: tested **8** times
  + *function* **is_passed**: tested **7** times
  + *function* **signature**: tested **7** times

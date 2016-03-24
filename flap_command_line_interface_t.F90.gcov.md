@@ -2,41 +2,42 @@
 
 |Metrics|||
 | --- | --- | --- |
-|Number of executable lines          |606||
-|Number of executed lines            |471|78%|
-|Number of unexecuted lines          |135|22%|
+|Number of executable lines          |644||
+|Number of executed lines            |490|76%|
+|Number of unexecuted lines          |154|24%|
 |Average hits per executed line      |45||
-|Number of procedures                |34||
-|Number of executed procedures       |29|85%|
-|Number of unexecuted procedures     |5|15%|
-|Average hits per executed procedure |34||
+|Number of procedures                |35||
+|Number of executed procedures       |29|83%|
+|Number of unexecuted procedures     |6|17%|
+|Average hits per executed procedure |35||
 
  --- 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:wN&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=78%25%7c22%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:0J&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=85%25%7c15%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:uP&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=76%25%7c24%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:zK&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=83%25%7c17%25)]()
 
 #### Unexecuted procedures
 
- + *subroutine* **cli_assign_cli**, line 1566
- + *subroutine* **errored**, line 1531
- + *subroutine* **finalize**, line 1585
- + *subroutine* **get_cla_list_varying_R16P**, line 889
- + *subroutine* **print_usage**, line 1454
+ + *function* **is_parsed**, line 478
+ + *subroutine* **cli_assign_cli**, line 1640
+ + *subroutine* **errored**, line 1605
+ + *subroutine* **finalize**, line 1659
+ + *subroutine* **get_cla_list_varying_R16P**, line 918
+ + *subroutine* **print_usage**, line 1528
 
 #### Executed procedures
 
- + *subroutine* **add**: tested **309** times
- + *function* **is_defined_group**: tested **280** times
- + *function* **is_defined**: tested **117** times
- + *subroutine* **get_cla**: tested **51** times
- + *subroutine* **init**: tested **36** times
+ + *subroutine* **add**: tested **319** times
+ + *function* **is_defined_group**: tested **292** times
+ + *function* **is_defined**: tested **123** times
+ + *subroutine* **get_cla**: tested **55** times
+ + *subroutine* **init**: tested **40** times
  + *subroutine* **add_group**: tested **21** times
- + *subroutine* **free**: tested **18** times
- + *subroutine* **check**: tested **18** times
- + *subroutine* **parse**: tested **18** times
- + *subroutine* **get_clasg_indexes**: tested **18** times
- + *subroutine* **get_args_from_invocation**: tested **17** times
- + *subroutine* **check_m_exclusive**: tested **13** times
+ + *subroutine* **free**: tested **20** times
+ + *subroutine* **check**: tested **20** times
+ + *subroutine* **parse**: tested **20** times
+ + *subroutine* **get_clasg_indexes**: tested **20** times
+ + *subroutine* **get_args_from_invocation**: tested **19** times
+ + *subroutine* **check_m_exclusive**: tested **15** times
  + *function* **is_called_group**: tested **9** times
  + *subroutine* **get_cla_list_varying_char**: tested **8** times
  + *subroutine* **set_mutually_exclusive_groups**: tested **7** times

@@ -2,14 +2,14 @@
 
 |Metrics|||
 | --- | --- | --- |
-|Number of executable lines          |597||
-|Number of executed lines            |386|65%|
-|Number of unexecuted lines          |211|35%|
-|Average hits per executed line      |171||
-|Number of procedures                |33||
-|Number of executed procedures       |28|85%|
+|Number of executable lines          |605||
+|Number of executed lines            |393|65%|
+|Number of unexecuted lines          |212|35%|
+|Average hits per executed line      |175||
+|Number of procedures                |34||
+|Number of executed procedures       |29|85%|
 |Number of unexecuted procedures     |5|15%|
-|Average hits per executed procedure |277||
+|Average hits per executed procedure |280||
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:oV&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=65%25%7c35%25)]()
@@ -17,28 +17,29 @@
 
 #### Unexecuted procedures
 
- + *subroutine* **cla_assign_cla**, line 1370
- + *subroutine* **get_cla_list_varying_R16P**, line 980
- + *subroutine* **raise_error_nargs_insufficient**, line 211
- + *subroutine* **raise_error_switch_unknown**, line 239
- + *subroutine* **raise_error_value_missing**, line 225
+ + *subroutine* **cla_assign_cla**, line 1396
+ + *subroutine* **get_cla_list_varying_R16P**, line 1006
+ + *subroutine* **raise_error_nargs_insufficient**, line 212
+ + *subroutine* **raise_error_switch_unknown**, line 240
+ + *subroutine* **raise_error_value_missing**, line 226
 
 #### Executed procedures
 
- + *subroutine* **free**: tested **2491** times
- + *subroutine* **finalize**: tested **2449** times
- + *subroutine* **check**: tested **309** times
- + *subroutine* **check_envvar_consistency**: tested **309** times
- + *subroutine* **check_action_consistency**: tested **309** times
- + *subroutine* **check_optional_consistency**: tested **309** times
- + *subroutine* **check_m_exclude_consistency**: tested **309** times
- + *subroutine* **check_named_consistency**: tested **309** times
- + *subroutine* **check_positional_consistency**: tested **309** times
- + *function* **is_required_passed**: tested **237** times
- + *function* **usage**: tested **134** times
+ + *subroutine* **free**: tested **2522** times
+ + *subroutine* **finalize**: tested **2480** times
+ + *subroutine* **check**: tested **319** times
+ + *subroutine* **check_envvar_consistency**: tested **319** times
+ + *subroutine* **check_action_consistency**: tested **319** times
+ + *subroutine* **check_optional_consistency**: tested **319** times
+ + *subroutine* **check_m_exclude_consistency**: tested **319** times
+ + *subroutine* **check_named_consistency**: tested **319** times
+ + *subroutine* **check_positional_consistency**: tested **319** times
+ + *function* **is_required_passed**: tested **251** times
+ + *subroutine* **sanitize_defaults**: tested **215** times
+ + *function* **usage**: tested **126** times
  + *function* **signature**: tested **113** times
- + *subroutine* **get_cla**: tested **48** times
- + *subroutine* **get_cla_from_buffer**: tested **41** times
+ + *subroutine* **get_cla**: tested **52** times
+ + *subroutine* **get_cla_from_buffer**: tested **45** times
  + *function* **check_list_size**: tested **36** times
  + *subroutine* **get_cla_list_varying_char**: tested **8** times
  + *subroutine* **check_choices**: tested **7** times

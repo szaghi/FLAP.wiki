@@ -2,7 +2,7 @@
 Signature
 
 ```fortran
-call cli%get(val, pref, group, switch, position, error)
+call cli%get(val, pref, args, group, switch, position, error)
 ```
 
 ##### Meaning
@@ -12,6 +12,7 @@ Get (retrieve) CLA (single or list) value(s) from CLAs values previously parsed.
 ```fortran
 class(*),               intent(inout) :: val      !< CLA value.
 character(*), optional, intent(in)    :: pref     !< Prefixing string.
+character(*), optional, intent(in)    :: args     !< String containing command line arguments.
 character(*), optional, intent(in)    :: group    !< Name of group (command) of CLAs.
 character(*), optional, intent(in)    :: switch   !< Switch name.
 integer(I4P), optional, intent(in)    :: position !< Position of positional CLA.
@@ -29,6 +30,7 @@ Note that the CLA value is retrieved by means of an unlimited polymorphic class,
 
 The following rules apply:
 
++ if `cli%parse(...)` is not been called before it is automatically called by `cli%get`: the optional argument `args` is passed from `cli%get` to `cli%parse`;
 + if no `group` is passed it assumed that the CLA belongs to the default (not named) one (group number 0);
 + if `switch` name is passed, the eventual `position` passed is not used; `switch` is checked with both `switch` and `switch_ab` definitions;
 + `position` must be passed for positional CLA;
