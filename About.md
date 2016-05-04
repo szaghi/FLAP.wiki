@@ -5,6 +5,8 @@
 
 #### Team Members
 * Stefano Zaghi, aka _szaghi_ <https://github.com/szaghi>
+* Izaak Beekman, aka _zbeekman_ <https://github.com/zbeekman>
+* Olle Hellman, aka _ollehelman_ <https://github.com/ollehellman>
 
 ##### Contributors
 
