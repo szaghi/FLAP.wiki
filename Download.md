@@ -24,7 +24,7 @@ The tree structure of the FLAP project is the following:
     │   ├── test_nested.f90
     │   └── test_string.f90
     └── third_party
-        └── IR_Precision
+        └── PENF
 ```
 
 A minimal manual installation requires the modules into `src/lib` that can be manually downloaded from the GitHub repository.

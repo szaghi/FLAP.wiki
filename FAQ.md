@@ -4,8 +4,8 @@ After initializing and constructing a command line interface object, call the `s
 
 ```fortran
 program MY_PROGRAM
-  use IR_Precision, only : I4P                    ! Integers and reals precision definition.
-  use flap,         only : command_line_interface ! Definition of command_line_interface type.
+  use penf, only : I4P                    ! Integers and reals precision definition.
+  use flap, only : command_line_interface ! Definition of command_line_interface type.
   implicit none
   integer(I4P) :: error
   type(command_line_interface) :: cli

@@ -30,7 +30,7 @@ src/
 │   ├── test_nested.f90
 │   └── test_string.f90
 └── third_party
-    └── IR_Precision
+    └── PENF
 ```
 
 The most easy way to compile FLAP is to use [FoBiS.py](https://github.com/szaghi/FoBiS) within the provided fobos file.
