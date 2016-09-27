@@ -1,5 +1,43 @@
 # Change Log
 
+## [Unreleased](https://github.com/szaghi/FLAP/tree/HEAD)
+
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.1.0...HEAD)
+
+**Implemented enhancements:**
+
+- Write markdown pages in the same way as manpages [\#59](https://github.com/szaghi/FLAP/issues/59)
+
+**Fixed bugs:**
+
+- test basic does not work properly! some big bug could be here... [\#67](https://github.com/szaghi/FLAP/issues/67)
+- Parsing default fix list of values [\#58](https://github.com/szaghi/FLAP/issues/58)
+
+**Closed issues:**
+
+- Cmake Compilation system and PENF reference [\#64](https://github.com/szaghi/FLAP/issues/64)
+
+## [v1.1.0](https://github.com/szaghi/FLAP/tree/v1.1.0) (2016-05-09)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.0.6...v1.1.0)
+
+## [v1.0.6](https://github.com/szaghi/FLAP/tree/v1.0.6) (2016-05-03)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.0.5...v1.0.6)
+
+**Closed issues:**
+
+- unit number specification for usage and version output [\#61](https://github.com/szaghi/FLAP/issues/61)
+- Cannot compile using ifort [\#60](https://github.com/szaghi/FLAP/issues/60)
+
+**Merged pull requests:**
+
+- Fixes \#61: More output control [\#62](https://github.com/szaghi/FLAP/pull/62) ([zbeekman](https://github.com/zbeekman))
+
+## [v1.0.5](https://github.com/szaghi/FLAP/tree/v1.0.5) (2016-04-05)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.0.4...v1.0.5)
+
+## [v1.0.4](https://github.com/szaghi/FLAP/tree/v1.0.4) (2016-03-25)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.0.3...v1.0.4)
+
 ## [v1.0.3](https://github.com/szaghi/FLAP/tree/v1.0.3) (2016-03-24)
 [Full Changelog](https://github.com/szaghi/FLAP/compare/v1.0.2...v1.0.3)
 
