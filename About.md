@@ -7,11 +7,11 @@
 * Stefano Zaghi, aka _szaghi_ <https://github.com/szaghi>
 * Izaak Beekman, aka _zbeekman_ <https://github.com/zbeekman>
 * Olle Hellman, aka _ollehelman_ <https://github.com/ollehellman>
+* _victorsndvg_,  <https://github.com/victorsndvg>;
 
 ##### Contributors
 
 * _brietzke_,  <https://github.com/brietzke>;
-* _victorsndvg_,  <https://github.com/victorsndvg>;
 * ... be the next! More details can be found in [[CONTRIBUTING]].
 
 ### Documentations
