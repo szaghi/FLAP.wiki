@@ -27,9 +27,7 @@ The tree structure of the FLAP project is the following:
         └── PENF
 ```
 
-A minimal manual installation requires the modules into `src/lib` that can be manually downloaded from the GitHub repository.
-
-However, to download all the available releases and utilities (fobos, license, readme, etc...), it can be convenient to _clone_ whole the project:
+To download all the available releases and utilities (fobos, license, readme, etc...), it can be convenient to _clone_ whole the project:
 
 ```shell
 git clone --recursive https://github.com/szaghi/FLAP
@@ -38,4 +36,4 @@ git clone --recursive https://github.com/szaghi/FLAP
 Alternatively, you can directly download a release from GitHub server, see the [[ChangeLog]].
 
 ### Requirements
-Before the download and compile FLAP you must check the [[requirements|Requirements]].
+Before download and compile FLAP you must check the [[requirements|Requirements]].
