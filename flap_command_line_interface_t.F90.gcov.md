@@ -2,27 +2,28 @@
 
 |Metrics|||
 | --- | --- | --- |
-|Number of executable lines          |644||
-|Number of executed lines            |490|76%|
-|Number of unexecuted lines          |154|24%|
-|Average hits per executed line      |45||
-|Number of procedures                |35||
-|Number of executed procedures       |29|83%|
-|Number of unexecuted procedures     |6|17%|
+|Number of executable lines          |580||
+|Number of executed lines            |418|72%|
+|Number of unexecuted lines          |162|28%|
+|Average hits per executed line      |47||
+|Number of procedures                |36||
+|Number of executed procedures       |29|81%|
+|Number of unexecuted procedures     |7|19%|
 |Average hits per executed procedure |35||
 
  --- 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:uP&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=76%25%7c24%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:zK&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=83%25%7c17%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:sR&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=72%25%7c28%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:xM&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=81%25%7c19%25)]()
 
 #### Unexecuted procedures
 
- + *function* **is_parsed**, line 478
- + *subroutine* **cli_assign_cli**, line 1640
- + *subroutine* **errored**, line 1605
- + *subroutine* **finalize**, line 1659
- + *subroutine* **get_cla_list_varying_R16P**, line 918
- + *subroutine* **print_usage**, line 1528
+ + *function* **is_parsed**, line 488
+ + *subroutine* **cli_assign_cli**, line 1711
+ + *subroutine* **errored**, line 1676
+ + *subroutine* **finalize**, line 1730
+ + *subroutine* **get_cla_list_varying_R16P**, line 933
+ + *subroutine* **print_usage**, line 1546
+ + *subroutine* **save_usage_to_markdown**, line 1623
 
 #### Executed procedures
 
@@ -41,6 +42,7 @@
  + *function* **is_called_group**: tested **9** times
  + *subroutine* **get_cla_list_varying_char**: tested **8** times
  + *subroutine* **set_mutually_exclusive_groups**: tested **7** times
+ + *function* **usage**: tested **6** times
  + *subroutine* **get_cla_list**: tested **5** times
  + *function* **is_passed**: tested **4** times
  + *subroutine* **get_cla_list_varying_R8P**: tested **4** times
@@ -50,10 +52,9 @@
  + *subroutine* **get_cla_list_varying_I2P**: tested **4** times
  + *subroutine* **get_cla_list_varying_I1P**: tested **4** times
  + *subroutine* **get_cla_list_varying_logical**: tested **4** times
- + *function* **usage**: tested **3** times
  + *function* **signature**: tested **3** times
- + *function* **sanitize_args**: tested **2** times
  + *subroutine* **get_args_from_string**: tested **1** times
+ + *function* **sanitize_args**: tested **1** times
  + *subroutine* **save_man_page**: tested **1** times
 
  --- 

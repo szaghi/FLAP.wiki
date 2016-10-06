@@ -2,26 +2,25 @@
 
 |Metrics|||
 | --- | --- | --- |
-|Number of executable lines          |605||
-|Number of executed lines            |393|65%|
-|Number of unexecuted lines          |212|35%|
-|Average hits per executed line      |175||
-|Number of procedures                |34||
-|Number of executed procedures       |29|85%|
-|Number of unexecuted procedures     |5|15%|
-|Average hits per executed procedure |280||
+|Number of executable lines          |556||
+|Number of executed lines            |363|65%|
+|Number of unexecuted lines          |193|35%|
+|Average hits per executed line      |176||
+|Number of procedures                |33||
+|Number of executed procedures       |29|88%|
+|Number of unexecuted procedures     |4|12%|
+|Average hits per executed procedure |281||
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:oV&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=65%25%7c35%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:0J&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=85%25%7c15%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:2H&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=88%25%7c12%25)]()
 
 #### Unexecuted procedures
 
- + *subroutine* **cla_assign_cla**, line 1396
- + *subroutine* **get_cla_list_varying_R16P**, line 1006
- + *subroutine* **raise_error_nargs_insufficient**, line 212
- + *subroutine* **raise_error_switch_unknown**, line 240
- + *subroutine* **raise_error_value_missing**, line 226
+ + *subroutine* **cla_assign_cla**, line 1437
+ + *subroutine* **raise_error_nargs_insufficient**, line 211
+ + *subroutine* **raise_error_switch_unknown**, line 239
+ + *subroutine* **raise_error_value_missing**, line 225
 
 #### Executed procedures
 
@@ -35,7 +34,7 @@
  + *subroutine* **check_named_consistency**: tested **319** times
  + *subroutine* **check_positional_consistency**: tested **319** times
  + *function* **is_required_passed**: tested **251** times
- + *subroutine* **sanitize_defaults**: tested **215** times
+ + *subroutine* **sanitize_defaults**: tested **244** times
  + *function* **usage**: tested **126** times
  + *function* **signature**: tested **113** times
  + *subroutine* **get_cla**: tested **52** times
