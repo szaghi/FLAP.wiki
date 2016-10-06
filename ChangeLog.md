@@ -1,8 +1,30 @@
 # Change Log
 
-## [Unreleased](https://github.com/szaghi/FLAP/tree/HEAD)
+## [v1.1.6](https://github.com/szaghi/FLAP/tree/v1.1.6) (2016-10-06)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.1.5...v1.1.6)
 
-[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.1.0...HEAD)
+**Implemented enhancements:**
+
+- Tag/Release compressed package does not contains submodules sources [\#70](https://github.com/szaghi/FLAP/issues/70)
+
+## [v1.1.5](https://github.com/szaghi/FLAP/tree/v1.1.5) (2016-10-05)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.1.4...v1.1.5)
+
+**Implemented enhancements:**
+
+- Installations information link and skeletal script [\#65](https://github.com/szaghi/FLAP/issues/65)
+
+## [v1.1.4](https://github.com/szaghi/FLAP/tree/v1.1.4) (2016-10-05)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.1.3...v1.1.4)
+
+## [v1.1.3](https://github.com/szaghi/FLAP/tree/v1.1.3) (2016-10-05)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.1.2...v1.1.3)
+
+## [v1.1.2](https://github.com/szaghi/FLAP/tree/v1.1.2) (2016-10-05)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.1.1...v1.1.2)
+
+## [v1.1.1](https://github.com/szaghi/FLAP/tree/v1.1.1) (2016-10-03)
+[Full Changelog](https://github.com/szaghi/FLAP/compare/v1.1.0...v1.1.1)
 
 **Implemented enhancements:**
 
@@ -15,6 +37,8 @@
 
 **Closed issues:**
 
+- Non initialized Error code in parse\(\) procedure [\#69](https://github.com/szaghi/FLAP/issues/69)
+- act argument in add\( \) subroutine [\#68](https://github.com/szaghi/FLAP/issues/68)
 - Cmake Compilation system and PENF reference [\#64](https://github.com/szaghi/FLAP/issues/64)
 
 ## [v1.1.0](https://github.com/szaghi/FLAP/tree/v1.1.0) (2016-05-09)
