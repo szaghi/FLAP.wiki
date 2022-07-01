@@ -2,14 +2,14 @@
 
 |Metrics|||
 | --- | --- | --- |
-|Number of executable lines          |36||
-|Number of executed lines            |36|100%|
+|Number of executable lines          |53||
+|Number of executed lines            |53|100%|
 |Number of unexecuted lines          |0|0%|
-|Average hits per executed line      |984||
+|Average hits per executed line      |1242||
 |Number of procedures                |4||
 |Number of executed procedures       |4|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |753||
+|Average hits per executed procedure |824||
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:9A&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=100%25%7c0%25)]()
@@ -21,9 +21,9 @@
 
 #### Executed procedures
 
- + *subroutine* **free_object**: tested **2647** times
- + *subroutine* **assign_object**: tested **360** times
- + *subroutine* **print_error_message**: tested **5** times
+ + *subroutine* **free_object**: tested **2879** times
+ + *subroutine* **assign_object**: tested **410** times
+ + *subroutine* **print_error_message**: tested **6** times
  + *subroutine* **print_version**: tested **1** times
 
  --- 

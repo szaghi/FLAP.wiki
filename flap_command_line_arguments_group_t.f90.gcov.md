@@ -1,38 +1,34 @@
 ### Coverage analysis of *flap_command_line_arguments_group_t.f90*
 
-|Metrics|||
+|Metrics| | |
 | --- | --- | --- |
-|Number of executable lines          |214||
-|Number of executed lines            |168|79%|
-|Number of unexecuted lines          |46|21%|
-|Average hits per executed line      |815||
-|Number of procedures                |15||
+|Number of executable lines          |238| |
+|Number of executed lines            |154|65%|
+|Number of unexecuted lines          |84|35%|
+|Average hits per executed line      |977| |
+|Number of procedures                |15| |
 |Number of executed procedures       |14|93%|
 |Number of unexecuted procedures     |1|7%|
-|Average hits per executed procedure |109||
-
- --- 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:wN&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=79%25%7c21%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:5E&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=93%25%7c7%25)]()
+|Average hits per executed procedure |143| |
 
 #### Unexecuted procedures
 
- + *subroutine* **clasg_assign_clasg**, line 582
+ + *subroutine* **clasg_assign_clasg**, line 590
 
 #### Executed procedures
 
- + *function* **is_defined**: tested **517** times
- + *subroutine* **check**: tested **360** times
- + *subroutine* **add**: tested **319** times
- + *subroutine* **free**: tested **105** times
- + *subroutine* **finalize**: tested **105** times
- + *subroutine* **sanitize_defaults**: tested **38** times
- + *subroutine* **is_required_passed**: tested **34** times
- + *subroutine* **parse**: tested **18** times
- + *subroutine* **check_m_exclusive**: tested **18** times
- + *function* **usage**: tested **8** times
+ + *function* **is_defined**: tested **689** times
+ + *subroutine* **check**: tested **464** times
+ + *subroutine* **add**: tested **405** times
+ + *subroutine* **free**: tested **141** times
+ + *subroutine* **finalize**: tested **133** times
+ + *subroutine* **sanitize_defaults**: tested **54** times
+ + *subroutine* **is_required_passed**: tested **49** times
+ + *subroutine* **parse**: tested **25** times
+ + *subroutine* **check_m_exclusive**: tested **23** times
+ + *function* **signature**: tested **15** times
  + *function* **is_passed**: tested **7** times
- + *function* **signature**: tested **7** times
+ + *function* **usage**: tested **7** times
  + *subroutine* **raise_error_m_exclude**: tested **1** times
  + *subroutine* **errored**: tested **1** times
 
