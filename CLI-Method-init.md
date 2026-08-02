@@ -48,7 +48,7 @@ call cli%init(progname="My Program",                       &
               help="to be used as:",                       &
               description="Just a toy example, do nothing",&
               license="MIT",                               &
-              authors"Jhon and Joane Doe",                 &
+              authors="Jhon and Joane Doe",                &
               examples=["toygo -h       ",                 &
                         "toygo --version"],                &
               epilog="Good bye"
